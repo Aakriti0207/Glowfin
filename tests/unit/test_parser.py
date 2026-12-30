@@ -101,6 +101,7 @@ package main
 import (
     "github.com/org/repo/v2"
     "gopkg.in/yaml.v3"
+    "k8s.io/api/core/v1"
     "github.com/org/repo/v2/pkg/store"
     custom "github.com/org/other/v3"
 )
@@ -112,6 +113,7 @@ import (
         ("yaml", "gopkg.in/yaml.v3"),
         ("store", "github.com/org/repo/v2/pkg/store"),
         ("custom", "github.com/org/other/v3"),
+        ("v1", "k8s.io/api/core/v1"),
     }
 
 

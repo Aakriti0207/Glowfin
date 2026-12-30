@@ -979,7 +979,7 @@ class _Extractor:
             else:
                 name = module.rsplit("/", 1)[-1]
 
-                if re.fullmatch(r"v\d+", name):
+                if re.fullmatch(r"v([2-9]|\d{2,})", name):
                     parts = module.rsplit("/", 2)
                     if len(parts) >= 2:
                         name = parts[-2]
